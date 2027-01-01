@@ -1,0 +1,14 @@
+@import "tailwindcss";
+:root{--bg:#101828;--card:#172135;--line:#2b3752;--text:#edf1fa;--muted:#a6b1c9;--accent:#9db4ff;color-scheme:dark}
+:root.light{--bg:#f7f9fd;--card:#fff;--line:#dbe1ee;--text:#131c30;--muted:#52607d;--accent:#2f4fc4;color-scheme:light}
+html{scroll-behavior:smooth;scroll-padding-top:5rem}
+body{background:var(--bg);color:var(--text);font-family:'Schibsted Grotesk',system-ui,sans-serif;line-height:1.65}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:1.5rem}
+.btn{display:inline-flex;align-items:center;gap:.5rem;border:1px solid var(--line);border-radius:8px;padding:.55rem 1rem;font-weight:500;cursor:pointer}
+.btn:hover{border-color:var(--accent)}
+.primary{background:var(--accent);color:var(--bg);border-color:var(--accent)}
+.muted{color:var(--muted)}
+.tag{border:1px solid var(--line);border-radius:6px;padding:.15rem .6rem;font-size:.85rem}
+.field{width:100%;background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:.7rem}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
