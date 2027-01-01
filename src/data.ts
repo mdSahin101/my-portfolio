@@ -9,7 +9,7 @@ export const profile = {
   resume: '',              // e.g. '/resume.pdf'
   email: '',
   linkedin: '',
-  githubUser: '',          // username only
+  githubUser: 'mdSahin101', // GitHub username
   cgpa: 'Add CGPA',
   graduation: 'Add expected graduation',
 }
